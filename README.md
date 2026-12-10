@@ -35,4 +35,4 @@ I build and ship LLM and ML systems end to end, from data cleaning and evaluatio
 
 ### 📫 Contact
 
-[LinkedIn](https://linkedin.com/in/mhmd-shehab) · [Hugging Face](https://huggingface.co/howxyz) · mhmd.nsem04@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mhmd-nsem-shehab-a564242b9) · [Hugging Face](https://huggingface.co/howxyz) · mhmd.nsem04@gmail.com
